@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ride With No Hassle | Car Rental</title>
+  <meta name="description" content="Ride With No Hassle: simple, transparent car rentals. Economy cars, SUVs, vans and premium vehicles with no hidden fees." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚗</text></svg>" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="logo">
+        <span class="logo-mark">R</span>
+        <span class="logo-text">Ride With <strong>No Hassle</strong></span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#fleet">Our Fleet</a>
+        <a href="#how">How It Works</a>
+        <a href="#why">Why Us</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+        <a href="#book" class="btn btn-sm btn-primary">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Car rental, minus the headaches</p>
+          <h1>Pick a car. Pick it up. <span class="accent">Drive off.</span></h1>
+          <p class="lead">Clear prices with no hidden fees, no long counter queues and no surprise charges at return. Book in under two minutes.</p>
+          <ul class="hero-points">
+            <li>Free cancellation up to 24h before pickup</li>
+            <li>Unlimited mileage on every rental</li>
+            <li>Basic insurance included</li>
+          </ul>
+        </div>
+
+        <form class="quick-book card" id="quickBook" novalidate>
+          <h2>Find your ride</h2>
+          <label>
+            Pickup location
+            <select name="location" required>
+              <option value="">Choose a location</option>
+              <option>Downtown Office</option>
+              <option>Airport Terminal</option>
+              <option>Train Station</option>
+            </select>
+          </label>
+          <div class="row-2">
+            <label>
+              Pickup date
+              <input type="date" name="pickup" required />
+            </label>
+            <label>
+              Return date
+              <input type="date" name="return" required />
+            </label>
+          </div>
+          <p class="form-error" aria-live="polite"></p>
+          <button type="submit" class="btn btn-primary btn-block">See available cars</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ FLEET ============ -->
+    <section class="section" id="fleet">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Our Fleet</p>
+          <h2>A car for every trip</h2>
+          <p>Every car is cleaned and checked before each rental.</p>
+        </div>
+
+        <div class="filters" role="tablist" aria-label="Filter cars by category">
+          <button class="chip active" data-filter="all">All</button>
+          <button class="chip" data-filter="economy">Economy</button>
+          <button class="chip" data-filter="suv">SUV</button>
+          <button class="chip" data-filter="van">Van</button>
+          <button class="chip" data-filter="premium">Premium</button>
+        </div>
+
+        <div class="fleet-grid" id="fleetGrid">
+          <!-- Cards are rendered by js/main.js from the FLEET list -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section section-alt" id="how">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">How It Works</p>
+          <h2>Three steps, zero hassle</h2>
+        </div>
+        <ol class="steps">
+          <li class="step card">
+            <span class="step-num">1</span>
+            <h3>Choose your car</h3>
+            <p>Browse the fleet, pick your dates and see the full price up front.</p>
+          </li>
+          <li class="step card">
+            <span class="step-num">2</span>
+            <h3>Send your request</h3>
+            <p>We confirm availability, usually within an hour during business hours.</p>
+          </li>
+          <li class="step card">
+            <span class="step-num">3</span>
+            <h3>Pick up and go</h3>
+            <p>Show your license, grab the keys and hit the road.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ WHY US ============ -->
+    <section class="section" id="why">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Why Us</p>
+          <h2>Renting should be the easy part</h2>
+        </div>
+        <div class="features">
+          <div class="feature">
+            <div class="feature-icon">💲</div>
+            <h3>Transparent pricing</h3>
+            <p>The price you see is the price you pay. Taxes and fees are shown before you book.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">🛡️</div>
+            <h3>Insurance included</h3>
+            <p>Basic coverage is included with every rental, with optional full coverage available.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">🧼</div>
+            <h3>Clean and serviced</h3>
+            <p>Every vehicle is sanitized and inspected between rentals.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">📞</div>
+            <h3>Real human support</h3>
+            <p>Call or text us any time during your rental. A real person will answer.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BOOKING ============ -->
+    <section class="section section-alt" id="book">
+      <div class="container book-inner">
+        <div class="book-copy">
+          <p class="eyebrow">Book Now</p>
+          <h2>Reserve your car</h2>
+          <p>Fill in your details and we'll confirm your booking. You don't pay anything until pickup.</p>
+
+          <div class="summary card" id="summary" hidden>
+            <h3>Price summary</h3>
+            <dl>
+              <div><dt>Car</dt><dd id="sumCar">-</dd></div>
+              <div><dt>Rental days</dt><dd id="sumDays">-</dd></div>
+              <div><dt>Daily rate</dt><dd id="sumRate">-</dd></div>
+              <div><dt>Extras</dt><dd id="sumExtras">-</dd></div>
+              <div class="total"><dt>Estimated total</dt><dd id="sumTotal">-</dd></div>
+            </dl>
+            <p class="fine">Estimate before taxes. Final price is confirmed by our team.</p>
+          </div>
+        </div>
+
+        <form class="booking-form card" id="bookingForm" novalidate>
+          <div class="row-2">
+            <label>
+              Full name
+              <input type="text" name="name" autocomplete="name" required />
+            </label>
+            <label>
+              Phone
+              <input type="tel" name="phone" autocomplete="tel" required />
+            </label>
+          </div>
+          <label>
+            Email
+            <input type="email" name="email" autocomplete="email" required />
+          </label>
+          <label>
+            Car
+            <select name="car" id="carSelect" required>
+              <option value="">Choose a car</option>
+            </select>
+          </label>
+          <label>
+            Pickup location
+            <select name="location" required>
+              <option value="">Choose a location</option>
+              <option>Downtown Office</option>
+              <option>Airport Terminal</option>
+              <option>Train Station</option>
+            </select>
+          </label>
+          <div class="row-2">
+            <label>
+              Pickup date
+              <input type="date" name="pickup" required />
+            </label>
+            <label>
+              Return date
+              <input type="date" name="return" required />
+            </label>
+          </div>
+          <fieldset class="extras">
+            <legend>Extras</legend>
+            <label class="check"><input type="checkbox" name="extra" value="gps" data-price="5" /> GPS navigation (+$5/day)</label>
+            <label class="check"><input type="checkbox" name="extra" value="childseat" data-price="7" /> Child seat (+$7/day)</label>
+            <label class="check"><input type="checkbox" name="extra" value="fullcover" data-price="15" /> Full insurance coverage (+$15/day)</label>
+            <label class="check"><input type="checkbox" name="extra" value="driver" data-price="10" /> Additional driver (+$10/day)</label>
+          </fieldset>
+          <label>
+            Notes (optional)
+            <textarea name="notes" rows="3" placeholder="Flight number, special requests…"></textarea>
+          </label>
+          <p class="form-error" aria-live="polite"></p>
+          <button type="submit" class="btn btn-primary btn-block">Request booking</button>
+          <p class="form-success" id="bookingSuccess" hidden></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="container narrow">
+        <div class="section-head">
+          <p class="eyebrow">FAQ</p>
+          <h2>Questions we get a lot</h2>
+        </div>
+        <details class="faq">
+          <summary>What do I need to rent a car?</summary>
+          <p>A valid driver's license held for at least 1 year, a government-issued ID and a credit or debit card in the driver's name. Minimum age is 21. Drivers under 25 may pay a young driver fee.</p>
+        </details>
+        <details class="faq">
+          <summary>Is there a mileage limit?</summary>
+          <p>No. Every rental includes unlimited mileage.</p>
+        </details>
+        <details class="faq">
+          <summary>What is your fuel policy?</summary>
+          <p>Full to full: you get the car with a full tank and return it full. If it isn't full, we refuel it at local pump prices plus a small service fee.</p>
+        </details>
+        <details class="faq">
+          <summary>Can I cancel or change my booking?</summary>
+          <p>Yes. Cancellation is free up to 24 hours before pickup, and you can change dates any time if a car is available.</p>
+        </details>
+        <details class="faq">
+          <summary>Do you require a deposit?</summary>
+          <p>A refundable security deposit is held on your card at pickup and released when you return the car.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section-dark" id="contact">
+      <div class="container contact-inner">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Get in touch</h2>
+          <p>Questions before you book? We're happy to help.</p>
+        </div>
+        <ul class="contact-list">
+          <!-- TODO: replace with your real details -->
+          <li><span>📍</span> 123 Main Street, Your City</li>
+          <li><span>📞</span> <a href="tel:+15555555555">(555) 555-5555</a></li>
+          <li><span>✉️</span> <a href="mailto:bookings@example.com">bookings@example.com</a></li>
+          <li><span>🕘</span> Mon–Sat 8:00–20:00 · Sun 9:00–17:00</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Ride With No Hassle. All rights reserved.</p>
+      <nav aria-label="Footer">
+        <a href="#fleet">Fleet</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
